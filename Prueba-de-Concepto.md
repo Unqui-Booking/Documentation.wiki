@@ -6,9 +6,6 @@
 
 ### Detalle y descripción 
 ***
-> _**Ver reservas de un escritorio**_ <br>
-El usuario estudiante ingresa en una página donde puede visualizar las reservas registradas para un escritorio específico y una fecha específica.<br>
-***
-> _**Reservar un escritorio**_ <br>
-El usuario estudiante puede reservar un escritorio para una fecha específica. Para llevar a cabo esto, debe ingresar en un formulario la hora de inicio y de fin de la reserva. 
+> _**Reservar un asiento**_ <br>
+El usuario estudiante ingresa en una página donde puede visualizar las reservas registradas para un escritorio específico y una fecha específica. También puede acceder a un pequeño formulario donde se le permite ingresar un horario de inicio y un horario de fin para reservar. Una vez que ingresa esta información, puede realizar la reserva y visualizarla como un nuevo registro en la lista de reservas.<br>
 ***
